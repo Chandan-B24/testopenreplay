@@ -4,7 +4,7 @@
   "workflowName": "New Workflow",
   "itemType": "workflow",
   "appId": "CwAKeFtimUwQxNHRcfpQF",
-  "folderId": "RpTBhiirflMTOYMwmEDfQ",
+  "folderId": "RiKDOeAaykonzbPmzuCCj",
   "type": "ORCHESTRATION",
   "version": "0.0.1",
   "steps": [
@@ -39,18 +39,24 @@
         "activityName": "RESTService",
         "activityGroup": "HTTP",
         "activityType": "EVENT_SOURCE",
+        "output": "GijrHkLUTClOSbuKijqsW",
         "name": "RESTService",
         "description": "",
-        "path": "/test",
+        "path": "/test/{userId}",
         "method": [
-          "GET"
+          "POST"
         ],
         "allowedMediaTypes": [
           "application/json"
         ],
         "headers": [],
         "queryParams": [],
-        "pathParams": [],
+        "pathParams": [
+          {
+            "name": "userId",
+            "type": "text"
+          }
+        ],
         "showHttpFormSelectionPanel": false,
         "config.name": "RESTService",
         "sourceSchemas": []
@@ -172,9 +178,9 @@
       "mappings": {
         "Response": {
           "body": {
-            "name": "\"Chandan\"",
-            "age": "\"23\"",
-            "person": "\"Personss\""
+            "name": "$.RESTService.body.name",
+            "age": "$.RESTService.body.age",
+            "person": "$.RESTService.body.person"
           }
         }
       },
