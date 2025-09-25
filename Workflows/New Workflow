@@ -4,7 +4,7 @@
   "workflowName": "New Workflow",
   "itemType": "workflow",
   "appId": "CwAKeFtimUwQxNHRcfpQF",
-  "folderId": "QluRbrHSJhxzGrCGFpkte",
+  "folderId": "sQyHTqMRMRipjicGesJep",
   "type": "ORCHESTRATION",
   "version": "0.0.1",
   "steps": [
@@ -78,7 +78,8 @@
         "config.name": "Response",
         "sourceSchemas": [
           "ozXRWzUyGxlNnnsNiPwTI"
-        ]
+        ],
+        "targetSchema": "GijrHkLUTClOSbuKijqsW"
       }
     }
   ],
