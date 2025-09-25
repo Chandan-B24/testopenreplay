@@ -4,7 +4,7 @@
   "workflowName": "New Workflow",
   "itemType": "workflow",
   "appId": "CwAKeFtimUwQxNHRcfpQF",
-  "folderId": "sQyHTqMRMRipjicGesJep",
+  "folderId": "RpTBhiirflMTOYMwmEDfQ",
   "type": "ORCHESTRATION",
   "version": "0.0.1",
   "steps": [
@@ -174,7 +174,7 @@
           "body": {
             "name": "\"Chandan\"",
             "age": "\"23\"",
-            "person": "\"Person\""
+            "person": "\"Personss\""
           }
         }
       },
